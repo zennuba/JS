@@ -1,0 +1,39 @@
+/*colorvariabler*/
+$bg:#02142b;
+$primaryColor:#cff6ea;
+$cta: #2e058d;
+$cta-hover: #fa3292;
+
+/*Space*/
+
+$space: 1rem; 
+
+* {margin: 0;}
+
+main {
+    background-color: $bg;
+    color: $primaryColor;
+    min-height: 100vh;  
+}
+.stage{
+    background-color: $primaryColor;
+    color: $bg;
+    display: none;
+    margin: 0 auto;
+    max-width: 800px;
+    padding: $space;
+    &.active{
+        display: block;
+    }
+}
+.btn { 
+    background-color: $cta;
+    border: none;
+    border-radius: $space;
+    color: $primaryColor;
+    padding: $space/2 $space;
+    
+}
+.btn:hover{
+    background-color: $cta-hover;
+}

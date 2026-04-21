@@ -1,0 +1,129 @@
+
+
+.app-frame {
+      display: flex;
+      justify-content: center;
+      align-items: end;
+      height:100vh;
+      width: 375px;
+     background: linear-gradient(
+  to top,  #063B68 10%,
+  #063B68 30%,
+  #4CA3DC 50%,
+  #7ECAFA 70%,
+  #FFFFFF 100%);
+}
+
+.app-screen {
+   display: flex;
+   flex-direction: column; /* lodret stack*/ 
+   justify-content: center;
+   align-items: center;
+      height: 588px;
+      width: 371px;
+      background-color: white;
+      border: 2px solid #BBE4FF;
+      border-radius: 80px 80px 0 0;   
+      }
+   
+.toggle-container {
+   align-content: center;
+   margin: 5%
+}
+      .switch { /* klik området*/
+         position: relative;
+         display: inline-block;
+         width: 271px;
+         height: 37px; 
+      }
+         /* Hide default HTML checkbox */
+      .switch input {
+         opacity: 0;
+         width: 0;
+         height: 0;
+         }
+
+      .slider {   /* track som slider "kører henad" */
+            position: absolute;
+            inset: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 57px;
+            
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            cursor: pointer;
+            background-color: #EEF4FF;
+            border: 2px solid #5CBCF7;
+            border-radius: 80px;
+         }
+
+      .slider::before { /* pseudo-element → den aflange blå knap “fake” ekstra boks */
+         position: absolute;  
+         content: "";
+         width: 49%;
+         height: 80%;
+         left: 0;
+         border-radius: 80px;
+         background-color: #5CBCF7;
+         border: 2px solid #EEF4FF;
+            transition: .4s; 
+         }
+
+     input:checked ~ .toggle-container .slider::before {
+  transform: translateX(100%);
+     }
+
+   
+   
+      .lightbulb-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 274px;
+      height: 309px;
+      border: 4px solid #4CA3DC;
+      border-radius: 80px;
+
+   }
+
+      .lightbulb-container  
+         .f {
+   display: block;
+  
+      }
+
+    #img-on {
+   display: none;
+   img
+
+
+      }
+
+   input:checked ~ .lightbulb-container #img-off {
+      display: none;
+   }
+
+      input:checked ~ .lightbulb-container #img-on {
+      display: block;
+   }
+
+   .label {
+      position: relative;
+      z-index: 2;
+      font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif  ;
+      font-weight: bold;
+      color: #001120;
+      }
+
+      .slider::before {
+      z-index: 1;
+      }
+
+      /* skjul checkbox */
+      #toggle {
+      display: none;
+}
